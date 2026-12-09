@@ -12,7 +12,7 @@ I build AI features for web applications, from prompt design and data quality ch
 ## 🚀 Some Tools I Have Used and Learned
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,tensorflow,react,nextjs,ts,js,tailwind,bootstrap,html,css&amp;theme=dark" alt="Python, TensorFlow, React, Next.js, TypeScript, JavaScript, Tailwind CSS, Bootstrap, HTML5, CSS3, laravel,php,java,cs,mysql,mongodb,git,github,linux,vite&amp;theme=dark" alt="Laravel, PHP, Java, C#, MySQL, MongoDB, Git, GitHub, Linux, Vite, vscode,figma,androidstudio,wordpress&amp;theme=dark" alt="VS Code, Figma, Android Studio, and WordPress" />
+  <img src="https://skillicons.dev/icons?i=py,tensorflow,react,nextjs,ts,js,tailwind,bootstrap,html,css,laravel,php,java,cs,mysql,mongodb,git,github,linux,vite,vscode,figma,androidstudio,wordpress&amp;theme=dark" alt="Python, TensorFlow, React, Next.js, TypeScript, JavaScript, Tailwind CSS, Bootstrap, HTML5, CSS3, Laravel, PHP, Java, C#, MySQL, MongoDB, Git, GitHub, Linux, Vite, VS Code, Figma, Android Studio, and WordPress" />
 </p>
 
 **Also in my CV:** OpenAI API, LLM applications, RAG, AI agents, prompt design, Keras, CNNs, computer vision, NumPy, Pandas, dataset curation, output scoring, Inertia.js, REST APIs, Microsoft SQL Server, PHPUnit, Shopify, R, and QGIS.
