@@ -9,26 +9,16 @@ I build AI features for web applications, from prompt design and data quality ch
 - 🛠️ Experienced in taking features from database schema and API through to the user interface.
 - 📫 Reach me at **[nipunarandeer553@gmail.com](mailto:nipunarandeer553@gmail.com)**.
 
-## Selected work
+## 🚀 Some Tools I Have Used and Learned
 
-**Waste classification with computer vision** — Built an Android app that uses a CNN to classify camera images into six waste categories. Trained the model with TensorFlow and Keras, stored predictions in SQL, and added reuse guidance for each material.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,tensorflow,react,nextjs,ts,js,tailwind,bootstrap,html,css&amp;theme=dark" alt="Python, TensorFlow, React, Next.js, TypeScript, JavaScript, Tailwind CSS, Bootstrap, HTML5, and CSS3" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=laravel,php,java,cs,mysql,mongodb,git,github,linux,vite&amp;theme=dark" alt="Laravel, PHP, Java, C#, MySQL, MongoDB, Git, GitHub, Linux, and Vite" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,figma,androidstudio,wordpress&amp;theme=dark" alt="VS Code, Figma, Android Studio, and WordPress" />
+</p>
 
-**ERP features and Zoho migration** — Developed custom ERP modules with Laravel, React, TypeScript, and MySQL. Built an import tool for more than five years of accounting records, reconciled invoices and bills, and improved company-level access controls.
-
-## Technologies
-
-| Area | Tools and technologies |
-| --- | --- |
-| AI and data | Python, OpenAI API, LLM applications, RAG, TensorFlow, Keras, NumPy, Pandas |
-| Front end | React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS |
-| Back end and databases | Laravel, PHP, REST APIs, MySQL, Microsoft SQL Server, MongoDB |
-| Development | Git, GitHub, Linux, Vite, PHPUnit, Android Studio |
-
-## Background
-
-- **AI/ML Engineer**, Virtusa (2026–present)
-- **AI/ML Intern**, Virtusa (2024–2025)
-- **Associate Software Engineer**, LogicStrand (2022–2024)
-- **BSc (Hons) Software Engineering**, Cardiff Metropolitan University (2021–2024)
-
-[View my GitHub repositories](https://github.com/Nipuna9945?tab=repositories)
+**Also in my CV:** OpenAI API, LLM applications, RAG, AI agents, prompt design, Keras, CNNs, computer vision, NumPy, Pandas, dataset curation, output scoring, Inertia.js, REST APIs, Microsoft SQL Server, PHPUnit, Shopify, R, and QGIS.
