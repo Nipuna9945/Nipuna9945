@@ -15,4 +15,6 @@ I build AI features for web applications, from prompt design and data quality ch
   <img src="https://skillicons.dev/icons?i=py,tensorflow,react,nextjs,ts,js,tailwind,bootstrap,html,css,laravel,php,java,cs,mysql,mongodb,git,github,linux,vite,vscode,figma,androidstudio,wordpress&amp;theme=dark" alt="Python, TensorFlow, React, Next.js, TypeScript, JavaScript, Tailwind CSS, Bootstrap, HTML5, CSS3, Laravel, PHP, Java, C#, MySQL, MongoDB, Git, GitHub, Linux, Vite, VS Code, Figma, Android Studio, and WordPress" />
 </p>
 
-**Also in my CV:** OpenAI API, LLM applications, RAG, AI agents, prompt design, Keras, CNNs, computer vision, NumPy, Pandas, dataset curation, output scoring, Inertia.js, REST APIs, Microsoft SQL Server, PHPUnit, Shopify, R, and QGIS.
+## Let's connect
+
+I'm interested in AI applications, full-stack engineering, and practical computer vision projects. You can reach me at [nipunarandeer553@gmail.com](mailto:nipunarandeer553@gmail.com) or explore my [GitHub repositories](https://github.com/Nipuna9945?tab=repositories).
