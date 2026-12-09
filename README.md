@@ -12,7 +12,14 @@ I build AI features for web applications, from prompt design and data quality ch
 ## 🚀 Some Tools I Have Used and Learned
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,tensorflow,react,nextjs,ts,js,tailwind,bootstrap,html,css,laravel,php,java,cs,mysql,mongodb,git,github,linux,vite,vscode,figma,androidstudio,wordpress&amp;theme=dark" alt="Python, TensorFlow, React, Next.js, TypeScript, JavaScript, Tailwind CSS, Bootstrap, HTML5, CSS3, Laravel, PHP, Java, C#, MySQL, MongoDB, Git, GitHub, Linux, Vite, VS Code, Figma, Android Studio, and WordPress" />
+  <img src="https://skillicons.dev/icons?i=py,tensorflow,react,nextjs,ts,js,tailwind,bootstrap,html,css,laravel,php,java,cs,mysql,mongodb,git,github,linux,vite,vscode,figma,androidstudio,wordpress,r&amp;theme=dark" alt="Python, TensorFlow, React, Next.js, TypeScript, JavaScript, Tailwind CSS, Bootstrap, HTML5, CSS3, Laravel, PHP, Java, C#, MySQL, MongoDB, Git, GitHub, Linux, Vite, VS Code, Figma, Android Studio, WordPress, and R" />
+</p>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inertiajs/inertiajs-original.svg" alt="Inertia.js" title="Inertia.js" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" alt="Keras" title="Keras" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" title="Pandas" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server" width="48" height="48" />
 </p>
 
 ## Let's connect
