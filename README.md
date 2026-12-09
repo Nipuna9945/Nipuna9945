@@ -1,58 +1,34 @@
-# Hi there, I'm Nipuna Randeer 👋
+# Hi, I'm Nipuna Randeer Bandara 👋
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nipuna9945&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nipuna9945&layout=compact&theme=dark)
+**AI/ML Engineer at Virtusa | Full-Stack Software Engineer | Sri Lanka**
 
+I build AI features for web applications, from prompt design and data quality checks to integration and release. My background includes generative AI evaluation, computer vision, and two years of full-stack development with Laravel, React, and TypeScript.
 
-<h2> 🚀 &nbsp;Some Tools I Have Used and Learned</h2>
-<p align="left">
-  <!-- VS Code -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="45" height="45"/>
-  <!-- NetBeans -->
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Apache_NetBeans_Logo.svg" alt="NetBeans" width="45" height="45"/>
-  <!-- HTML -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="45" height="45"/>
-  <!-- CSS -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="45" height="45"/>
-  <!-- Bootstrap -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="45" height="45"/>
-  <!-- PHP -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="45" height="45"/>
-  <!-- JavaScript -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
-  <!-- Java -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
-  <!-- C# -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" width="45" height="45"/>
-  <!-- Python -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
-  <!-- R -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" alt="R" width="45" height="45"/>
-  <!-- MySQL -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="45" height="45"/>
-  <!-- Figma -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="45" height="45"/>
-  <!-- Jupyter Notebook -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter Notebook" width="45" height="45"/>
-</p>
+- 🔭 Currently building LLM-powered features, AI assistants, and workflow automation at Virtusa.
+- 🧠 Previously worked on training data and output evaluation for Adobe Firefly.
+- 🛠️ Experienced in taking features from database schema and API through to the user interface.
+- 📫 Reach me at **[nipunarandeer553@gmail.com](mailto:nipunarandeer553@gmail.com)**.
 
+## Selected work
 
+**Waste classification with computer vision** — Built an Android app that uses a CNN to classify camera images into six waste categories. Trained the model with TensorFlow and Keras, stored predictions in SQL, and added reuse guidance for each material.
 
+**ERP features and Zoho migration** — Developed custom ERP modules with Laravel, React, TypeScript, and MySQL. Built an import tool for more than five years of accounting records, reconciled invoices and bills, and improved company-level access controls.
 
+## Technologies
 
+| Area | Tools and technologies |
+| --- | --- |
+| AI and data | Python, OpenAI API, LLM applications, RAG, TensorFlow, Keras, NumPy, Pandas |
+| Front end | React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS |
+| Back end and databases | Laravel, PHP, REST APIs, MySQL, Microsoft SQL Server, MongoDB |
+| Development | Git, GitHub, Linux, Vite, PHPUnit, Android Studio |
 
+## Background
 
-<!--
-**Nipuna9945/Nipuna9945** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **AI/ML Engineer**, Virtusa (2026–present)
+- **AI/ML Intern**, Virtusa (2024–2025)
+- **Associate Software Engineer**, LogicStrand (2022–2024)
+- **BSc (Hons) Software Engineering**, Cardiff Metropolitan University (2021–2024)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[View my GitHub repositories](https://github.com/Nipuna9945?tab=repositories)
